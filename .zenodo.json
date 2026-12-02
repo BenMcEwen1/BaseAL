@@ -1,0 +1,19 @@
+{
+  "title": "BaseAL: An Open-Source Evaluation Framework for Active Learning",
+  "upload_type": "software",
+  "description": "BaseAL is an evaluation framework for active learning methods operating on pre-computed embeddings, with an experiment manager, standardised metrics, active testing (validation) budget allocation and an interactive web application.",
+  "creators": [
+    {
+      "name": "McEwen, Ben J.",
+      "orcid": "0000-0002-0869-7717",
+      "affiliation": "Department of Theoretical and Computational Ecology, Institute for Biodiversity and Ecosystem Dynamics (IBED), University of Amsterdam, the Netherlands"
+    },
+    {
+      "name": "Zhang, Shiqi",
+      "orcid": "0009-0008-6012-8088",
+      "affiliation": "Faculty of Information Technology and Communication Sciences, Tampere University, Finland"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["active learning", "active testing", "evaluation", "validation", "data challenges"]
+}
