@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18467564.svg)](https://doi.org/10.5281/zenodo.18467564)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18467563.svg)](https://doi.org/10.5281/zenodo.18467563)
 
 <h1>
   <img src="app/public/baseAL_logo.png" alt="Logo" width="35" height="30">
@@ -194,13 +194,12 @@ apptainer shell --bind /any/required/paths:/mnt baseal.sif
 If you use this software, please cite:
 ```bibtex
 @software{mcewen_baseal,
-  author={McEwen, Ben and Zhang, Shiqi},
-  title={{BaseAL}: Active Learning Baseline},
+  author={McEwen, Ben J. and Zhang, Shiqi},
+  title={{BaseAL}: An Open-Source Evaluation Framework for Active Learning},
   year=2026,
-  version={v1.2},
   publisher={Zenodo},
-  doi={10.5281/zenodo.21806638},
-  url={https://doi.org/10.5281/zenodo.21806638}
+  doi={10.5281/zenodo.18467563},
+  url={https://doi.org/10.5281/zenodo.18467563}
 }
 ```
 
